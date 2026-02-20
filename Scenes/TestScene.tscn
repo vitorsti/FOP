@@ -1,0 +1,140 @@
+[gd_scene load_steps=3 format=3 uid="uid://6ipq5avynu4v"]
+
+[ext_resource type="Script" uid="uid://bhkdiisj1plvf" path="res://Scripts/UI/DropArea.cs" id="1_cguwc"]
+[ext_resource type="Script" uid="uid://dx36lxsb2gt15" path="res://Scripts/UI/DraggableUI.cs" id="2_wicfy"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.281187, 0.281187, 0.281187, 1)
+
+[node name="DropArea" type="Control" parent="." groups=["DropArea"]]
+anchors_preset = 0
+offset_left = 839.0
+offset_top = 513.0
+offset_right = 937.0
+offset_bottom = 611.0
+pivot_offset = Vector2(49, 49)
+script = ExtResource("1_cguwc")
+onDropReset = true
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="ColorRect" parent="DropArea"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="DraggablePlacement" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Draggable" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1373.0
+offset_top = 606.0
+offset_right = -447.0
+offset_bottom = -374.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(50, 50)
+script = ExtResource("2_wicfy")
+resetPositionOnRelease = false
+smoothMovement = true
+allowDragAndDrop = true
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="ColorRect" parent="DraggablePlacement/Draggable"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 1, 0, 1)
+
+[node name="Draggable2" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1597.0
+offset_top = 283.0
+offset_right = -223.0
+offset_bottom = -697.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(50, 50)
+script = ExtResource("2_wicfy")
+resetPositionOnRelease = false
+smoothMovement = true
+allowDragAndDrop = true
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="ColorRect" parent="DraggablePlacement/Draggable2"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 1, 1, 1)
+
+[node name="Draggable3" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 215.0
+offset_top = 701.0
+offset_right = -1605.0
+offset_bottom = -279.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(50, 50)
+script = ExtResource("2_wicfy")
+resetPositionOnRelease = false
+smoothMovement = true
+allowDragAndDrop = true
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="ColorRect" parent="DraggablePlacement/Draggable3"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 0, 1, 1)

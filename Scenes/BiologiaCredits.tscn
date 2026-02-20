@@ -1,0 +1,109 @@
+[gd_scene load_steps=8 format=3 uid="uid://c3q21o42cwikh"]
+
+[ext_resource type="Script" uid="uid://r7qh2xcm5m7t" path="res://Scripts/ConveartedScripts/ChangeScene.gd" id="1_gppqi"]
+[ext_resource type="Texture2D" uid="uid://drwvriilmsvfm" path="res://Sprites/CreditsCicloCardiacoPt.png" id="1_hy4wu"]
+[ext_resource type="Texture2D" uid="uid://ck3p8fgfqc718" path="res://Sprites/Componntes.png" id="2_qpxju"]
+[ext_resource type="Texture2D" uid="uid://nywd13cdsww8" path="res://Sprites/Tonicidade/creditos/PORTUGUES.png" id="4_pdpje"]
+[ext_resource type="Texture2D" uid="uid://bb6gljlvjxqda" path="res://Sprites/Sinapse/creditsPt.png" id="5_un4sr"]
+[ext_resource type="Script" uid="uid://bopy5nbps7nmt" path="res://Scenes/FullscreenController.gd" id="6_u6lxt"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gppqi"]
+atlas = ExtResource("2_qpxju")
+region = Rect2(701, 643, 356, 96)
+margin = Rect2(0.555, 0, 0, 0)
+
+[node name="BiologiaCredits" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="LoadScene" type="Node" parent="."]
+script = ExtResource("1_gppqi")
+
+[node name="CicloCardiacoBkground" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_hy4wu")
+expand_mode = 1
+
+[node name="exitButton" type="Button" parent="CicloCardiacoBkground"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 32.0
+offset_top = -104.0
+offset_right = 456.0
+grow_vertical = 0
+theme_override_font_sizes/font_size = 55
+text = "QUIT_KEY"
+icon = SubResource("AtlasTexture_gppqi")
+flat = true
+icon_alignment = 1
+
+[node name="OsomoseBkgroung" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_pdpje")
+expand_mode = 1
+
+[node name="exitButton" type="Button" parent="OsomoseBkgroung"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 32.0
+offset_top = -104.0
+offset_right = 456.0
+grow_vertical = 0
+theme_override_font_sizes/font_size = 55
+text = "QUIT_KEY"
+icon = SubResource("AtlasTexture_gppqi")
+flat = true
+icon_alignment = 1
+
+[node name="NeuronioBkground" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_un4sr")
+expand_mode = 1
+
+[node name="exitButton" type="Button" parent="NeuronioBkground"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 32.0
+offset_top = -104.0
+offset_right = 456.0
+grow_vertical = 0
+theme_override_font_sizes/font_size = 55
+text = "QUIT_KEY"
+icon = SubResource("AtlasTexture_gppqi")
+flat = true
+icon_alignment = 1
+
+[node name="FullscreenController" type="Node" parent="."]
+script = ExtResource("6_u6lxt")
+fullscreenEnabled = false
+
+[connection signal="pressed" from="CicloCardiacoBkground/exitButton" to="LoadScene" method="load_scene" binds= ["res://Scenes/BiologiaChooseLanguage.tscn"]]
+[connection signal="pressed" from="OsomoseBkgroung/exitButton" to="LoadScene" method="load_scene" binds= ["res://Scenes/BiologiaChooseLanguage.tscn"]]
+[connection signal="pressed" from="NeuronioBkground/exitButton" to="LoadScene" method="load_scene" binds= ["res://Scenes/BiologiaChooseLanguage.tscn"]]

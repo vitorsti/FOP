@@ -1,0 +1,2595 @@
+[gd_scene load_steps=35 format=3 uid="uid://ctmvs7booyyxc"]
+
+[ext_resource type="Script" uid="uid://c8b0j4gc33kbj" path="res://Scripts/ConveartedScripts/ConfirmDragSlots.gd" id="1_m07n4"]
+[ext_resource type="Texture2D" uid="uid://ck3p8fgfqc718" path="res://Sprites/Componntes.png" id="2_bhwv4"]
+[ext_resource type="Script" uid="uid://dsino537wp6w2" path="res://Scripts/ConveartedScripts/RandomizePositions.gd" id="2_h8du2"]
+[ext_resource type="Texture2D" uid="uid://cm4ac3qm1utt7" path="res://Sprites/explanationtextholderlevel3.png" id="3_67n7h"]
+[ext_resource type="Script" uid="uid://dc5esfxyt2rpo" path="res://Scripts/ConveartedScripts/CheatDragNDrop.gd" id="3_hxe7u"]
+[ext_resource type="Texture2D" uid="uid://dud6qrxj0xk74" path="res://Sprites/ExperimentNumber.png" id="4_clpj1"]
+[ext_resource type="Script" uid="uid://r7qh2xcm5m7t" path="res://Scripts/ConveartedScripts/ChangeScene.gd" id="4_rddnr"]
+[ext_resource type="Script" uid="uid://c1vdo7syirael" path="res://Scripts/ConveartedScripts/DropArea.gd" id="5_iqght"]
+[ext_resource type="Script" uid="uid://de5v6bbr5nyq4" path="res://Scripts/ConveartedScripts/ManualTranslate.gd" id="9_po1sf"]
+[ext_resource type="Texture2D" uid="uid://61a6nogphdge" path="res://Sprites/balckoutImage.png" id="10_cjgg2"]
+[ext_resource type="Script" uid="uid://b331rn3ah6f0u" path="res://Scripts/ConveartedScripts/DraggableUI.gd" id="10_m07n4"]
+[ext_resource type="Texture2D" uid="uid://t7eqr45dq4mn" path="res://Sprites/FeedbackScreenGood.png" id="11_0vcly"]
+[ext_resource type="Script" uid="uid://dlyrbja2ffcjy" path="res://Scripts/ConveartedScripts/FeedbackModalManager.gd" id="11_m07n4"]
+[ext_resource type="Texture2D" uid="uid://ceacxuk7jt6rs" path="res://Sprites/feedbackButton.png" id="12_l1jdc"]
+[ext_resource type="Texture2D" uid="uid://d1st5d6ja4omr" path="res://Sprites/FeedbackScreenBad.png" id="13_8n7fp"]
+[ext_resource type="Script" uid="uid://bopy5nbps7nmt" path="res://Scenes/FullscreenController.gd" id="16_h8du2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n88e2"]
+atlas = ExtResource("2_bhwv4")
+region = Rect2(417, 185, 100, 122)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fb5sy"]
+atlas = ExtResource("2_bhwv4")
+region = Rect2(701, 643, 356, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l2mds"]
+atlas = ExtResource("2_bhwv4")
+region = Rect2(1131, 643, 356, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4lypr"]
+atlas = ExtResource("2_bhwv4")
+region = Rect2(1195, 178, 104, 174)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_clpj1"]
+atlas = ExtResource("2_bhwv4")
+region = Rect2(302, 1232, 171, 196)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h757n"]
+atlas = ExtResource("2_bhwv4")
+region = Rect2(676, 1006, 105, 106)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_owlg8"]
+atlas = ExtResource("2_bhwv4")
+region = Rect2(512, 1232, 172, 196)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fryo0"]
+atlas = ExtResource("2_bhwv4")
+region = Rect2(723, 1232, 171, 196)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5r5g5"]
+atlas = ExtResource("2_bhwv4")
+region = Rect2(96, 1235, 167, 190)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0iy2w"]
+atlas = ExtResource("2_bhwv4")
+region = Rect2(676, 1006, 105, 106)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ypyfq"]
+atlas = ExtResource("2_bhwv4")
+region = Rect2(934, 1232, 171, 196)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_67n7h"]
+atlas = ExtResource("2_bhwv4")
+region = Rect2(676, 1006, 105, 106)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bccqi"]
+atlas = ExtResource("2_bhwv4")
+region = Rect2(676, 1006, 105, 106)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bhwv4"]
+atlas = ExtResource("2_bhwv4")
+region = Rect2(676, 1006, 105, 106)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_irbh0"]
+atlas = ExtResource("2_bhwv4")
+region = Rect2(676, 1006, 105, 106)
+
+[sub_resource type="LabelSettings" id="LabelSettings_clpj1"]
+font_size = 19
+font_color = Color(0.219608, 0.215686, 0.368627, 1)
+outline_size = 1
+outline_color = Color(0.219608, 0.215686, 0.368627, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_owlg8"]
+font_size = 15
+font_color = Color(0.219608, 0.215686, 0.368627, 1)
+outline_size = 1
+outline_color = Color(0.219608, 0.215686, 0.368627, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oftr2"]
+atlas = ExtResource("2_bhwv4")
+region = Rect2(676, 1006, 105, 106)
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_m07n4")
+
+[node name="Randomizer" type="Node" parent="."]
+script = ExtResource("2_h8du2")
+
+[node name="Cheat" type="Node" parent="."]
+script = ExtResource("3_hxe7u")
+
+[node name="LoadScene" type="Node" parent="."]
+script = ExtResource("4_rddnr")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.580392, 0.847059, 0.968627, 1)
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -641.0
+offset_top = -399.0
+offset_right = 335.0
+offset_bottom = 540.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="GridContainer" parent="Control"]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.003
+anchor_right = 0.998
+anchor_bottom = 0.9990001
+offset_left = -1.0
+offset_top = 0.18300009
+offset_right = -0.048034668
+offset_bottom = -0.06109619
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/h_separation = 15
+theme_override_constants/v_separation = 15
+columns = 6
+
+[node name="DropArea1" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "1"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea1"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea1"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea2" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "1.1"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea2"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea2"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea3" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "2"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea3"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea3"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea4" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "3.1"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea4"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea4"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea5" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "4.1"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea5"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea5"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea6" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "4.2"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea6"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea6"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea7" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "2.9"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea7"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea7"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea8" type="Control" parent="Control/HBoxContainer" groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea8"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea8"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea9" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "2.1"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea9"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea9"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea10" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "3.1"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea10"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea10"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea11" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "4.1"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea11"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea11"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea12" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "4.2"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea12"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea12"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea13" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "3"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea13"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea13"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea14" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "1.3"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea14"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea14"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea15" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "2"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea15"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea15"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea16" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "3.2"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea16"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea16"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea17" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "4.2"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea17"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea17"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea18" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "4.2"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea18"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea18"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea19" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "4"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea19"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea19"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea20" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "1.4"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea20"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea20"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea21" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "2"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea21"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea21"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea22" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "3.3"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea22"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea22"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea23" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "4.2"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea23"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea23"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea24" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "4.1"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea24"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea24"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea25" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "5"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea25"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea25"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea26" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "1.5"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea26"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea26"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea27" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "2"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea27"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea27"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea28" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "3.4"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea28"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea28"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea29" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "4.2"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea29"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea29"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DropArea30" type="Control" parent="Control/HBoxContainer" node_paths=PackedStringArray("dropPlacement") groups=["DropArea"]]
+custom_minimum_size = Vector2(150, 175)
+layout_mode = 2
+script = ExtResource("5_iqght")
+onDropReset = true
+dropKey = "4.2"
+dropPlacement = NodePath("Control")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="Control/HBoxContainer/DropArea30"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_n88e2")
+
+[node name="Control" type="Control" parent="Control/HBoxContainer/DropArea30"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TopArea" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.16000001
+anchor_bottom = 0.462
+offset_right = -0.2000122
+offset_bottom = 0.039978027
+grow_horizontal = 2
+texture = ExtResource("3_67n7h")
+expand_mode = 1
+
+[node name="LevelArea" type="TextureRect" parent="TopArea"]
+layout_mode = 0
+offset_top = 28.0
+offset_right = 227.0
+offset_bottom = 121.0
+texture = ExtResource("4_clpj1")
+expand_mode = 5
+metadata/_edit_group_ = true
+
+[node name="Label" type="RichTextLabel" parent="TopArea/LevelArea"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 32
+text = "LEVEL_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("9_po1sf")
+TranslationKey = "LEVEL_KEY"
+_translations = {
+"{number}": "2"
+}
+
+[node name="Label" type="Label" parent="TopArea"]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 144.0
+offset_right = 298.0
+offset_bottom = 456.0
+theme_override_colors/font_color = Color(0.00784314, 0.0313726, 0.368627, 1)
+theme_override_font_sizes/font_size = 30
+text = "LEVEL_TWO_LABEL_HEART"
+autowrap_mode = 3
+
+[node name="QuitButton" type="TextureButton" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 25.0
+offset_top = -82.0
+offset_right = 268.0
+offset_bottom = -15.0
+grow_vertical = 0
+texture_normal = SubResource("AtlasTexture_fb5sy")
+ignore_texture_size = true
+stretch_mode = 1
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="QuitButton"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 40
+text = "QUIT_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ConfirmButton" type="TextureButton" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 25.0
+offset_top = -163.0
+offset_right = 268.0
+offset_bottom = -96.0
+grow_vertical = 0
+texture_normal = SubResource("AtlasTexture_l2mds")
+ignore_texture_size = true
+stretch_mode = 1
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="ConfirmButton"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 40
+text = "VERIFY_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Arrow" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 618.0
+offset_top = -450.0
+offset_right = 722.0
+offset_bottom = -276.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = SubResource("AtlasTexture_4lypr")
+
+[node name="Arrow2" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -714.0
+offset_top = -450.0
+offset_right = -610.0
+offset_bottom = -276.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = SubResource("AtlasTexture_4lypr")
+flip_h = true
+
+[node name="DraggablePlacement" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -315.0
+offset_right = 315.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Draggable" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 662.0
+offset_top = -390.0
+offset_right = 777.0
+offset_bottom = -260.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "1.5"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_clpj1")
+expand_mode = 1
+
+[node name="Draggable2" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 787.0
+offset_top = -390.0
+offset_right = 902.0
+offset_bottom = -260.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "2"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable2"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_h757n")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement/Draggable2"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 19
+text = "RELAXED_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Draggable3" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 912.0
+offset_top = -390.0
+offset_right = 1027.0
+offset_bottom = -260.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "3.3"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable3"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_h757n")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement/Draggable3"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 19
+text = "CONTRACTING_EJECTION_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Draggable4" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 1037.0
+offset_top = -390.0
+offset_right = 1152.0
+offset_bottom = -260.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "4.2"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable4"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_h757n")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement/Draggable4"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 19
+text = "CLOSED_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Draggable5" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 1162.0
+offset_top = -390.0
+offset_right = 1277.0
+offset_bottom = -260.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "3"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable5"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_h757n")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement/Draggable5"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0.117647, 0.690196, 1)
+theme_override_font_sizes/font_size = 14
+text = "ISOOLUMETRIC_VENTRI_CONTRACT_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Draggable6" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 662.0
+offset_top = -250.0
+offset_right = 777.0
+offset_bottom = -120.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "1.4"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable6"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_owlg8")
+expand_mode = 1
+
+[node name="Draggable7" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 787.0
+offset_top = -250.0
+offset_right = 902.0
+offset_bottom = -120.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "2"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable7"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_h757n")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement/Draggable7"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 19
+text = "RELAXED_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Draggable8" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 912.0
+offset_top = -250.0
+offset_right = 1027.0
+offset_bottom = -120.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "4.1"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable8"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_h757n")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement/Draggable8"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 19
+text = "OPEN_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Draggable9" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 1037.0
+offset_top = -250.0
+offset_right = 1152.0
+offset_bottom = -120.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "3.1"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable9"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_h757n")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement/Draggable9"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 14
+text = "RELAXED_FILLING_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Draggable10" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 1162.0
+offset_top = -250.0
+offset_right = 1277.0
+offset_bottom = -120.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "2.1"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable10"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_h757n")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement/Draggable10"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 14
+text = "CONTRACTING_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Draggable11" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 662.0
+offset_top = -110.0
+offset_right = 777.0
+offset_bottom = 20.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "1.3"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable11"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_fryo0")
+expand_mode = 1
+
+[node name="Draggable12" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 787.0
+offset_top = -110.0
+offset_right = 902.0
+offset_bottom = 20.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "2"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable12"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_h757n")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement/Draggable12"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 14
+text = "RELAXED_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Draggable13" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 912.0
+offset_top = -110.0
+offset_right = 1027.0
+offset_bottom = 20.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "1"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable13"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_h757n")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement/Draggable13"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0.117647, 0.690196, 1)
+theme_override_font_sizes/font_size = 14
+text = "PASSIVE_FILLING_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Draggable14" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 1037.0
+offset_top = -110.0
+offset_right = 1152.0
+offset_bottom = 20.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "4.2"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable14"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_h757n")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement/Draggable14"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 14
+text = "CLOSED_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Draggable15" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 1162.0
+offset_top = -110.0
+offset_right = 1277.0
+offset_bottom = 20.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "4.2"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable15"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_h757n")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement/Draggable15"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 14
+text = "CLOSED_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Draggable16" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 662.0
+offset_top = 30.0
+offset_right = 777.0
+offset_bottom = 160.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "1.1"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable16"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_5r5g5")
+expand_mode = 1
+
+[node name="Draggable17" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 787.0
+offset_top = 30.0
+offset_right = 902.0
+offset_bottom = 160.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "3.1"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable17"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_h757n")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement/Draggable17"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 14
+text = "RELAXED_FILLING_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Draggable18" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 912.0
+offset_top = 30.0
+offset_right = 1027.0
+offset_bottom = 160.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "4.2"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable18"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_h757n")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement/Draggable18"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 14
+text = "CLOSED_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Draggable19" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 1037.0
+offset_top = 30.0
+offset_right = 1152.0
+offset_bottom = 160.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "4.1"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable19"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_h757n")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement/Draggable19"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 14
+text = "OPEN_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Draggable20" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 1162.0
+offset_top = 30.0
+offset_right = 1277.0
+offset_bottom = 160.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "4.2"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable20"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_h757n")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement/Draggable20"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 14
+text = "CLOSED_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Draggable21" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 662.0
+offset_top = 170.0
+offset_right = 777.0
+offset_bottom = 300.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "3.2"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable21"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_0iy2w")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement/Draggable21"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 14
+text = "ISOVOLUMETRIC_CONTRACTION_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Draggable22" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 787.0
+offset_top = 170.0
+offset_right = 902.0
+offset_bottom = 300.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "3.4"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable22"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_h757n")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement/Draggable22"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 14
+text = "ISOVOLUMETRIC_RELAXATION_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Draggable23" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 912.0
+offset_top = 170.0
+offset_right = 1027.0
+offset_bottom = 300.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "4.2"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable23"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_h757n")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement/Draggable23"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 14
+text = "CLOSED_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Draggable24" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 1037.0
+offset_top = 170.0
+offset_right = 1152.0
+offset_bottom = 300.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "4"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable24"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_h757n")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement/Draggable24"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0.117647, 0.690196, 1)
+theme_override_font_sizes/font_size = 14
+text = "EJECTION_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Draggable25" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 1162.0
+offset_top = 170.0
+offset_right = 1277.0
+offset_bottom = 300.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "2.9"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable25"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_h757n")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement/Draggable25"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0.117647, 0.690196, 1)
+theme_override_font_sizes/font_size = 14
+text = "ATRIAL_CONTRACTION_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Draggable26" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 662.0
+offset_top = 310.0
+offset_right = 777.0
+offset_bottom = 440.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "2"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable26"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_h757n")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement/Draggable26"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 14
+text = "RELAXED_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Draggable27" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 787.0
+offset_top = 310.0
+offset_right = 902.0
+offset_bottom = 440.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "4.1"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable27"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_h757n")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement/Draggable27"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 14
+text = "OPEN_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Draggable28" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 912.0
+offset_top = 310.0
+offset_right = 1027.0
+offset_bottom = 440.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "4.2"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable28"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_h757n")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement/Draggable28"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 14
+text = "CLOSED_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Draggable29" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = 1037.0
+offset_top = 310.0
+offset_right = 1152.0
+offset_bottom = 440.0
+script = ExtResource("10_m07n4")
+resetPositionOnRelease = false
+dropKey = "5"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable29"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_h757n")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement/Draggable29"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0.117647, 0.690196, 1)
+theme_override_font_sizes/font_size = 14
+text = "ISOVOLUMETRIC_VENTRI_RELAX_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Draggable30" type="Control" parent="DraggablePlacement"]
+custom_minimum_size = Vector2(115, 130)
+anchors_preset = 0
+offset_left = -157.0
+offset_top = -201.0
+offset_right = -13.0
+offset_bottom = -47.0
+script = ExtResource("10_m07n4")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable30"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_ypyfq")
+expand_mode = 1
+
+[node name="GridContainer" type="GridContainer" parent="DraggablePlacement"]
+visible = false
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -615.0
+offset_top = -392.0
+offset_bottom = 675.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 5
+
+[node name="colums" type="Control" parent="."]
+layout_mode = 1
+anchor_right = 1.0
+anchor_bottom = 0.133
+offset_left = 320.0
+offset_right = -627.0
+offset_bottom = 0.3600006
+grow_horizontal = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="colums"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 17.0
+offset_bottom = -21.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 64
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="colums/HBoxContainer"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_67n7h")
+
+[node name="Label" type="Label" parent="colums/HBoxContainer/TextureRect"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.219608, 0.215686, 0.368627, 1)
+theme_override_font_sizes/font_size = 26
+text = "PHASE_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect2" type="TextureRect" parent="colums/HBoxContainer"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_bccqi")
+
+[node name="Label" type="Label" parent="colums/HBoxContainer/TextureRect2"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.219608, 0.215686, 0.368627, 1)
+theme_override_font_sizes/font_size = 26
+text = "FIGURE_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect3" type="TextureRect" parent="colums/HBoxContainer"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_bhwv4")
+
+[node name="Label" type="Label" parent="colums/HBoxContainer/TextureRect3"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.219608, 0.215686, 0.368627, 1)
+theme_override_font_sizes/font_size = 21
+text = "ARTERIAL_STATE_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="TextureRect4" type="TextureRect" parent="colums/HBoxContainer"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_irbh0")
+
+[node name="Label" type="Label" parent="colums/HBoxContainer/TextureRect4"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.219608, 0.215686, 0.368627, 1)
+text = "VENTRICULAR_STATE_KEY"
+label_settings = SubResource("LabelSettings_clpj1")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="TextureRect5" type="TextureRect" parent="colums/HBoxContainer"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_irbh0")
+
+[node name="Label" type="Label" parent="colums/HBoxContainer/TextureRect5"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.219608, 0.215686, 0.368627, 1)
+text = "ATRIOVENTRICULAR_VALVES_KEY"
+label_settings = SubResource("LabelSettings_owlg8")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="TextureRect6" type="TextureRect" parent="colums/HBoxContainer"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_oftr2")
+
+[node name="Label" type="Label" parent="colums/HBoxContainer/TextureRect6"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.219608, 0.215686, 0.368627, 1)
+theme_override_font_sizes/font_size = 21
+text = "AORTIC_VALVES_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="FeedbackScreens" type="Control" parent="." node_paths=PackedStringArray("good", "bad")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("11_m07n4")
+good = NodePath("FeedBackScreenGood")
+bad = NodePath("FeedBackScreenBad")
+metadata/_edit_lock_ = true
+
+[node name="FeedBackScreenGood" type="TextureRect" parent="FeedbackScreens"]
+visible = false
+self_modulate = Color(1, 1, 1, 0.588235)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("10_cjgg2")
+
+[node name="Modal" type="TextureRect" parent="FeedbackScreens/FeedBackScreenGood"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -425.0
+offset_top = -235.0
+offset_right = 425.0
+offset_bottom = 235.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("11_0vcly")
+stretch_mode = 4
+
+[node name="Title" type="Label" parent="FeedbackScreens/FeedBackScreenGood/Modal"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -142.0
+offset_top = 59.0
+offset_right = 187.0
+offset_bottom = 155.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.180392, 0.545098, 0.411765, 1)
+theme_override_font_sizes/font_size = 65
+text = "WIN_KEY"
+
+[node name="Text" type="Label" parent="FeedbackScreens/FeedBackScreenGood/Modal"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -289.0
+offset_top = 143.0
+offset_right = 305.0
+offset_bottom = 338.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.192157, 0.435294, 0.545098, 1)
+theme_override_font_sizes/font_size = 35
+text = "WIN_TEXT_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton" type="TextureButton" parent="FeedbackScreens/FeedBackScreenGood/Modal"]
+layout_mode = 0
+offset_left = 287.0
+offset_top = 333.0
+offset_right = 564.0
+offset_bottom = 418.0
+texture_normal = ExtResource("12_l1jdc")
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="FeedbackScreens/FeedBackScreenGood/Modal/TextureButton"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -55.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.192157, 0.435294, 0.545098, 1)
+theme_override_font_sizes/font_size = 36
+text = "CONTINUE_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FeedBackScreenBad" type="TextureRect" parent="FeedbackScreens"]
+visible = false
+self_modulate = Color(1, 1, 1, 0.588235)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("10_cjgg2")
+
+[node name="Modal" type="TextureRect" parent="FeedbackScreens/FeedBackScreenBad"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -425.0
+offset_top = -235.0
+offset_right = 425.0
+offset_bottom = 235.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("13_8n7fp")
+stretch_mode = 4
+
+[node name="Title" type="Label" parent="FeedbackScreens/FeedBackScreenBad/Modal"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -142.0
+offset_top = 59.0
+offset_right = 187.0
+offset_bottom = 155.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.701961, 0.223529, 0.223529, 1)
+theme_override_font_sizes/font_size = 65
+text = "LOSE_KEY"
+
+[node name="Text" type="Label" parent="FeedbackScreens/FeedBackScreenBad/Modal"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -289.0
+offset_top = 143.0
+offset_right = 305.0
+offset_bottom = 338.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.192157, 0.435294, 0.545098, 1)
+theme_override_font_sizes/font_size = 35
+text = "LOSE_TEXT_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton" type="TextureButton" parent="FeedbackScreens/FeedBackScreenBad/Modal"]
+layout_mode = 0
+offset_left = 287.0
+offset_top = 333.0
+offset_right = 564.0
+offset_bottom = 418.0
+texture_normal = ExtResource("12_l1jdc")
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="FeedbackScreens/FeedBackScreenBad/Modal/TextureButton"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -55.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.192157, 0.435294, 0.545098, 1)
+theme_override_font_sizes/font_size = 36
+text = "CONTINUE_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FullscreenController" type="Node" parent="."]
+script = ExtResource("16_h8du2")
+fullscreenEnabled = false
+
+[connection signal="on_fail_signal" from="." to="FeedbackScreens" method="trigger_modal" binds= [false]]
+[connection signal="on_pass_signal" from="." to="FeedbackScreens" method="trigger_modal" binds= [true]]
+[connection signal="pressed" from="QuitButton" to="LoadScene" method="load_scene" binds= ["res://Scenes/BiologiaChooseLanguage.tscn"]]
+[connection signal="pressed" from="ConfirmButton" to="." method="confirm_button"]
+[connection signal="pressed" from="FeedbackScreens/FeedBackScreenGood/Modal/TextureButton" to="LoadScene" method="load_scene" binds= ["res://Scenes/BiologiaCredits.tscn"]]
+[connection signal="pressed" from="FeedbackScreens/FeedBackScreenBad/Modal/TextureButton" to="FeedbackScreens/FeedBackScreenBad" method="set_visible" binds= [false]]

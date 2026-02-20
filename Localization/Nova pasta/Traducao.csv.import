@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://qw7yr76xj4w1"
+
+[deps]
+
+files=["res://Localization/Nova pasta/Traducao.pt_BR.translation", "res://Localization/Nova pasta/Traducao.en.translation", "res://Localization/Nova pasta/Traducao.es.translation"]
+
+source_file="res://Localization/Nova pasta/Traducao.csv"
+dest_files=["res://Localization/Nova pasta/Traducao.pt_BR.translation", "res://Localization/Nova pasta/Traducao.en.translation", "res://Localization/Nova pasta/Traducao.es.translation"]
+
+[params]
+
+compress=true
+delimiter=0

@@ -1,0 +1,70 @@
+keys,pt-BR,en,es
+LEVEL_KEY,Fase {number},Level {number},Nível {number}
+EXPERIMENT_KEY,Experimento {number},Experiment {number},Experimento {number}
+QUIT_KEY,Sair,Quit,Salir
+BACK_KEY,Voltar,Back,Volver
+VERIFY_KEY,Verificar,Verify,Verificar
+OSMOLARITY_KEY,Osmolaridade,Osmolarity,Osmolaridad
+EFFECT_CELL_KEY,Efeito na célula,Effect on the cell,Efecto en la célula
+TONICITY_KEY,Tonicidade,Tonicity,Tonicidad
+TUBE_KEY,Tubo,Tube,Tubo
+CELL_FIGURES_KEY,Figuras Células,Cell Figures,Figuras de Células
+UREA_KEY,Ureia,Urea,Urea
+SUCROSE_KEY,Sacarose,Sucrose,Sacarosa
+PHASE_KEY,Fase,Phase,Fase
+FIGURE_KEY,Figura,Figure,Figura
+ARTERIAL_STATE_KEY,Estado Arterial,Arterial State,Estado Arterial
+VENTRICULAR_STATE_KEY,Estado Ventricular,Ventricular State,Estado Ventricular
+ATRIOVENTRICULAR_VALVES_KEY,Valvas Atrioventriculares,Atrioventricular Valves,Valvas atrioventriculares
+AORTIC_VALVES_KEY,Valvas pulmonar e aórtica,Pulmonary and Aortic Valves,Válvulas pulmonar y aórtica
+RELAXED_KEY,Relaxado,Relaxed,Relajado
+CONTRACTING_EJECTION_KEY,Em contração ejeção,Contracting - Ejection,En contracción - Eyección
+CLOSED_KEY,Fechadas,Closed,Cerradas
+ISOOLUMETRIC_VENTRI_CONTRACT_KEY,Contração ventricular isovolumétrica,Isovolumetric Ventricular Contraction,Contracción ventricular isovolumétrica
+OPEN_KEY,Abertas,Open,Abiertas
+RELAXED_FILLING_KEY,Relaxado em enchimento,Relaxed - Filling,Relajado en llenado
+CONTRACTING_KEY,Em contração,Contracting,En contracción
+PASSIVE_FILLING_KEY,Enchimento passivo,Passive Filling,Llenado pasivo
+ISOVOLUMETRIC_CONTRACTION_KEY,Em contração isovolumétrica,Isovolumetric Contraction,Contracción isovolumétrica
+ISOVOLUMETRIC_RELAXATION_KEY,Em relaxamento isovolumétrico,Isovolumetric Relaxation,Relajación isovolumétrica
+EJECTION_KEY,Ejeção,Ejection,Eyección
+ATRIAL_CONTRACTION_KEY,Contração Atrial,Atrial Contraction,Contracción auricular
+ISOVOLUMETRIC_VENTRI_RELAX_KEY,Relaxamento ventricular isovolumétrico,Isovolumetric Ventricular Relaxation,Relajación ventricular isovolumétrica
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+ISOTONIC_KEY,Isotônica,Isotonic,Isotónica
+HYPOTONIC_KEY,Hipotônica,Hypotonic,Hipotónica
+HYPERTONIC_KEY,Hipertônica,Hypertonic,Hipert[onica
+HYPOSMATIC_KEY,Hiposmótica,Hyposmotic,Hiposmática
+HYPEROSMOTIC_KEY,Hiperosmótica,Hyperosmotic,Hiperosmótica
+ISOSMOTIC_KEY,Isosmótica,Isosmatic,Isosmática
+,,,
+,,,
+"EXPERIMENT_1_TITLE,""Indique o efeito das soluções no volume celular, avaliando o fluxo resultante de água [color=red](Entra água na célula? Sai água da célula?)[/color] e classifique as soluções quanto à tonicidade:"",Indicate the effect of the solutions on cell volume by evaluating the resulting water flow [color=red](Does water enter the cell? Does water leave the cell?)[/color] and classify the solutions according to their tonicity:,Indique el efecto de las soluciones sobre el volumen celular evaluando el flujo resultante de agua [color=red](¿Entra agua en la célula? ¿Sale agua de la célula?)[/color] y clasifique las soluciones según su tonicidad:"
+"EXPERIMENT_2_TITLE,""Classifique as soluçõesa quanto à osmolaridade e tonicidade, e indique seus efeitos no volume celular:"",""Classify the solutions according to osmolarity and tonicity, and indicate their effects on cell volume:"",""Clasifica las soluciones según su osmolaridad y tonicidad, e indica sus efectos sobre el volumen celular:"""
+"EXPERIMENT_3_TITLE,""Classifique as soluções à osmolaridade e tonicidade, e indique seus efeitos sobre o volume das hemácias."",""Classify the solutions by osmolarity and tonicity, and indicate their effects on red blood cell volume."",""Clasifica las soluciones según su osmolaridad y tonicidad, e indica sus efectos sobre el volumen de los glóbulos rojos."""
+"EXPERIMENT_3_LABEL,""As letras identificam cada tubo."
+"Selecione e arraste cada letra para a solução correspondente na tabela."",""The letters identify each tube."
+"Select and drag each letter to the corresponding solution in the table."",""Las letras identifican cada tubo."
+"Selecciona y arrastra cada letra a la solución correspondiente en la tabla."""
+"BELOW_DRAG_KEY,""Abaixo existem [color=red]{number}[/color] fichas de cada figura."
+"Selecione e arraste para a tabela ao lado:"",""Below, there are [color=red]{number}[/color] tokens for each figure."
+"Select and drag them to the table on the side."",""A continuación, hay [color=red]{number}[/color] fichas de cada figura."
+"Selecciona y arrástralas a la tabla de al lado."""
+NOTE_BLUE_ARROWS_KEY,OBS: as flechas azuis nas figuras indicam o fluxo resultade de água através da membrana celular.,Note: The blue arrows in the figures indicate the resulting water flow across the cell membrane.,Nota: Las flechas azules en las figuras indican el flujo resultante de agua a través de la membrana celular.
+"LEVEL_ONE_LABEL_HEART_KEY,""Preencha a tabela de acordo com as fases do ciclo cardíaco, iniciando pela fase de enchimento passivo:"",""Fill in the table according to the phases of the cardiac cycle, starting with the passive filling phase:"",""Complete la tabla de acuerdo con las fases del ciclo cardíaco, comenzando por la fase de llenado pasivo:"""
+"LEVEL_TWO_LABEL_HEART_KEY,""Preencha a tabela de acordo com as fases do ciclo cardíaco, iniciando pela fase de enchimento passivo:"",""Fill in the table according to the phases of the cardiac cycle, starting with the passive filling phase:"",""Complete la tabla de acuerdo con las fases del ciclo cardíaco, comenzando por la fase de llenado pasivo:"""
+"LEVEL_ONE_LABEL_OSMOSE,""Indique o efeito das soluções no volume celular, avaliando o fluxo resultante de água [color=red](Entra água na célula? Sai água da célula?)[/color] e classifique as soluções quanto à tonicidade:"",Indicate the effect of the solutions on cell volume by evaluating the resulting water flow [color=red](Does water enter the cell? Does water leave the cell?)[/color] and classify the solutions according to their tonicity.,Indique el efecto de las soluciones sobre el volumen celular evaluando el flujo resultante de agua [color=red](¿Entra agua en la célula? ¿Sale agua de la célula?)[/color] y clasifique las soluciones según su tonicidad."
+,,,,
+,,,,
+INTRO_CARDIAC_CYCLE,Este jogo educacional tem o\nobjetivo de ajudar voc� a\ncompreender a sequ�ncia de\neventos que ocorrem durante\no ciclo card�aco.\n\nBoa sorte nas 2 fases do jogo!,This educational game aims\nto help you to understand the\nsequence of events that occur\nduring the cardiac cycle.\n\nGood luck in the 2 stages of the game!,Este juego tiene como objetivo\nayudarle a entender la\nsequencia de eventos que\nocurren durante el ciclo\ncard�aco.\n\nBuena suerte en las 2 etapas del juego!

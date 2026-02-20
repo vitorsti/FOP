@@ -1,0 +1,97 @@
+[gd_scene load_steps=8 format=3 uid="uid://b2x5yflkeca1c"]
+
+[ext_resource type="Texture2D" uid="uid://c3eeplplale5" path="res://Sprites/Tonicidade/Intros-pt/intro - 0.png" id="1_3xwlw"]
+[ext_resource type="Script" uid="uid://b7proc6hub4fc" path="res://Scripts/ScreenCycle.gd" id="1_12n1u"]
+[ext_resource type="Texture2D" uid="uid://ck3p8fgfqc718" path="res://Sprites/Componntes.png" id="2_aqr23"]
+[ext_resource type="Texture2D" uid="uid://bxynhqn6gvbmt" path="res://Sprites/Tonicidade/Intros-pt/intro - 1.png" id="3_12n1u"]
+[ext_resource type="Texture2D" uid="uid://dx8ij53483e7i" path="res://Sprites/Tonicidade/Intros-pt/intro - 2.png" id="4_uyc5r"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3xwlw"]
+atlas = ExtResource("2_aqr23")
+region = Rect2(701, 643, 356, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_12n1u"]
+atlas = ExtResource("2_aqr23")
+region = Rect2(1131, 643, 356, 96)
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ScreensManager" type="Node" parent="." node_paths=PackedStringArray("screenDisplay")]
+script = ExtResource("1_12n1u")
+screenDisplay = NodePath("../ScreenDisplay")
+images = Array[Texture2D]([ExtResource("1_3xwlw"), ExtResource("3_12n1u"), ExtResource("4_uyc5r")])
+
+[node name="ScreenDisplay" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_3xwlw")
+
+[node name="Quit" type="TextureButton" parent="ScreenDisplay"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 56.0
+offset_top = -104.0
+offset_right = 478.0
+offset_bottom = -15.0
+grow_vertical = 0
+texture_normal = SubResource("AtlasTexture_3xwlw")
+ignore_texture_size = true
+stretch_mode = 1
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="ScreenDisplay/Quit"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 51
+text = "QUIT_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Continue" type="TextureButton" parent="ScreenDisplay"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -478.0
+offset_top = -106.0
+offset_right = -56.0
+offset_bottom = -16.0
+grow_horizontal = 0
+grow_vertical = 0
+texture_normal = SubResource("AtlasTexture_12n1u")
+ignore_texture_size = true
+stretch_mode = 1
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="ScreenDisplay/Continue"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 51
+text = "CONTINUE_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="ScreenDisplay/Quit" to="ScreensManager" method="Previous"]
+[connection signal="pressed" from="ScreenDisplay/Continue" to="ScreensManager" method="Next"]

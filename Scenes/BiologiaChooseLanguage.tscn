@@ -1,0 +1,290 @@
+[gd_scene load_steps=10 format=3 uid="uid://d1u3av57d42ul"]
+
+[ext_resource type="Texture2D" uid="uid://c4jp13rqts0px" path="res://Sprites/CicloCardiacoMenuBackground.png" id="2_i71nh"]
+[ext_resource type="Texture2D" uid="uid://jwfjw5vvyn80" path="res://Sprites/MenuButton.png" id="3_j61sl"]
+[ext_resource type="Texture2D" uid="uid://d3oath11bf0mc" path="res://Sprites/Tonicidade/menuBackgroundTonicidade.png" id="4_i71nh"]
+[ext_resource type="Script" uid="uid://r7qh2xcm5m7t" path="res://Scripts/ConveartedScripts/ChangeScene.gd" id="4_rhpb6"]
+[ext_resource type="Texture2D" uid="uid://ck3p8fgfqc718" path="res://Sprites/Componntes.png" id="4_u2ckn"]
+[ext_resource type="Script" uid="uid://d27tdebkvrxln" path="res://Scripts/ConveartedScripts/SetLanguage.gd" id="5_2t1vg"]
+[ext_resource type="Texture2D" uid="uid://dsx4b8a8c0byk" path="res://Sprites/Sinapse/Tela Inicial.png" id="5_j61sl"]
+[ext_resource type="Script" uid="uid://bopy5nbps7nmt" path="res://Scenes/FullscreenController.gd" id="8_u2ckn"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eplt6"]
+atlas = ExtResource("4_u2ckn")
+region = Rect2(701, 643, 356, 96)
+margin = Rect2(0.555, 0, 0, 0)
+filter_clip = true
+
+[node name="BiologiaChooseLanguage" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BkgroundCicloCardiaco" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_i71nh")
+expand_mode = 1
+
+[node name="ptButton" type="Button" parent="BkgroundCicloCardiaco"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -478.0
+offset_top = -274.0
+offset_right = 482.0
+offset_bottom = -105.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 55
+text = "Quebra-Cabeça do Ciclo Cardíaco"
+icon = ExtResource("3_j61sl")
+flat = true
+icon_alignment = 1
+
+[node name="enButton" type="Button" parent="BkgroundCicloCardiaco"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -480.0
+offset_top = -83.0
+offset_right = 480.0
+offset_bottom = 86.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 55
+text = "Cardiac Cycle Puzzle"
+icon = ExtResource("3_j61sl")
+flat = true
+icon_alignment = 1
+
+[node name="esButton" type="Button" parent="BkgroundCicloCardiaco"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -483.0
+offset_top = 115.0
+offset_right = 477.0
+offset_bottom = 284.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 55
+text = "Rompecabezas del Ciclo Cardíaco"
+icon = ExtResource("3_j61sl")
+flat = true
+icon_alignment = 1
+
+[node name="exitButton" type="Button" parent="BkgroundCicloCardiaco"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_top = -118.0
+offset_right = 493.0
+offset_bottom = 5.0
+grow_vertical = 0
+theme_override_font_sizes/font_size = 55
+text = "QUIT_KEY"
+icon = SubResource("AtlasTexture_eplt6")
+flat = true
+autowrap_mode = 3
+icon_alignment = 1
+expand_icon = true
+
+[node name="BkgroundOsmoseTonicidadea" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_i71nh")
+expand_mode = 1
+
+[node name="ptButton" type="Button" parent="BkgroundOsmoseTonicidadea"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -478.0
+offset_top = -274.0
+offset_right = 482.0
+offset_bottom = -105.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 55
+text = "Tonicidade"
+icon = ExtResource("3_j61sl")
+flat = true
+icon_alignment = 1
+
+[node name="enButton" type="Button" parent="BkgroundOsmoseTonicidadea"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -480.0
+offset_top = -83.0
+offset_right = 480.0
+offset_bottom = 86.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 55
+text = "Tonicity"
+icon = ExtResource("3_j61sl")
+flat = true
+icon_alignment = 1
+
+[node name="esButton" type="Button" parent="BkgroundOsmoseTonicidadea"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -483.0
+offset_top = 115.0
+offset_right = 477.0
+offset_bottom = 284.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 55
+text = "Tonicidad"
+icon = ExtResource("3_j61sl")
+flat = true
+icon_alignment = 1
+
+[node name="exitButton" type="Button" parent="BkgroundOsmoseTonicidadea"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_top = -118.0
+offset_right = 493.0
+offset_bottom = 5.0
+grow_vertical = 0
+theme_override_font_sizes/font_size = 55
+text = "QUIT_KEY"
+icon = SubResource("AtlasTexture_eplt6")
+flat = true
+autowrap_mode = 3
+icon_alignment = 1
+expand_icon = true
+
+[node name="BkgroundSinapse" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_j61sl")
+expand_mode = 1
+
+[node name="ptButton" type="Button" parent="BkgroundSinapse"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.296
+anchor_top = 0.61700004
+anchor_right = 0.296
+anchor_bottom = 0.61700004
+offset_left = -334.32
+offset_top = -141.36005
+offset_right = 333.68
+offset_bottom = 140.63995
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 55
+text = "Jogar"
+icon = ExtResource("3_j61sl")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="ptButton2" type="Button" parent="BkgroundSinapse"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.70600003
+anchor_top = 0.615
+anchor_right = 0.70600003
+anchor_bottom = 0.615
+offset_left = -334.52002
+offset_top = -96.20001
+offset_right = 335.47998
+offset_bottom = 96.79999
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 55
+text = "Play"
+icon = ExtResource("3_j61sl")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="exitButton" type="Button" parent="BkgroundSinapse"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_top = -118.0
+offset_right = 493.0
+offset_bottom = 5.0
+grow_vertical = 0
+theme_override_font_sizes/font_size = 55
+text = "Sair|Exit"
+icon = SubResource("AtlasTexture_eplt6")
+flat = true
+autowrap_mode = 3
+icon_alignment = 1
+expand_icon = true
+
+[node name="LoadScene" type="Node" parent="."]
+script = ExtResource("4_rhpb6")
+
+[node name="SetLanguage" type="Node" parent="."]
+script = ExtResource("5_2t1vg")
+
+[node name="FullscreenController" type="Node" parent="."]
+script = ExtResource("8_u2ckn")
+
+[connection signal="pressed" from="BkgroundCicloCardiaco/ptButton" to="LoadScene" method="load_scene" binds= ["res://Scenes/BiologiaLevel1.tscn"]]
+[connection signal="pressed" from="BkgroundCicloCardiaco/ptButton" to="SetLanguage" method="set_language" binds= ["pt_br"]]
+[connection signal="pressed" from="BkgroundCicloCardiaco/enButton" to="LoadScene" method="load_scene" binds= ["res://Scenes/BiologiaLevel1.tscn"]]
+[connection signal="pressed" from="BkgroundCicloCardiaco/enButton" to="SetLanguage" method="set_language" binds= ["en"]]
+[connection signal="pressed" from="BkgroundCicloCardiaco/esButton" to="LoadScene" method="load_scene" binds= ["res://Scenes/BiologiaLevel1.tscn"]]
+[connection signal="pressed" from="BkgroundCicloCardiaco/esButton" to="SetLanguage" method="set_language" binds= ["es"]]
+[connection signal="pressed" from="BkgroundOsmoseTonicidadea/ptButton" to="LoadScene" method="load_scene" binds= ["res://Scenes/OsmoseLevel0.tscn"]]
+[connection signal="pressed" from="BkgroundOsmoseTonicidadea/ptButton" to="SetLanguage" method="set_language" binds= ["pt_br"]]
+[connection signal="pressed" from="BkgroundOsmoseTonicidadea/enButton" to="LoadScene" method="load_scene" binds= ["res://Scenes/OsmoseLevel0.tscn"]]
+[connection signal="pressed" from="BkgroundOsmoseTonicidadea/enButton" to="SetLanguage" method="set_language" binds= ["en"]]
+[connection signal="pressed" from="BkgroundOsmoseTonicidadea/esButton" to="LoadScene" method="load_scene" binds= ["res://Scenes/OsmoseLevel0.tscn"]]
+[connection signal="pressed" from="BkgroundOsmoseTonicidadea/esButton" to="SetLanguage" method="set_language" binds= ["es"]]
+[connection signal="pressed" from="BkgroundSinapse/ptButton" to="LoadScene" method="load_scene" binds= ["res://Scenes/NeuronioLevel1.tscn"]]
+[connection signal="pressed" from="BkgroundSinapse/ptButton" to="SetLanguage" method="set_language" binds= ["pt_br"]]
+[connection signal="pressed" from="BkgroundSinapse/ptButton2" to="LoadScene" method="load_scene" binds= ["res://Scenes/NeuronioLevel1.tscn"]]
+[connection signal="pressed" from="BkgroundSinapse/ptButton2" to="SetLanguage" method="set_language" binds= ["en"]]

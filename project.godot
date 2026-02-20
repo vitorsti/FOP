@@ -1,0 +1,78 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
+[application]
+
+config/name="Sinapse"
+run/main_scene="uid://d1u3av57d42ul"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+config/icon="uid://bdw5hnhhnyfpw"
+
+[autoload]
+
+DebugDraw2D="*uid://62r1n8lhmmei"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/mode=3
+
+[dotnet]
+
+project/assembly_name="DragNDropBiologiaGodot"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/debugdraw2d/plugin.cfg")
+
+[global_group]
+
+DropArea=""
+
+[internationalization]
+
+locale/translation_remaps={
+"res://Sprites/CreditsCicloCardiacoPt.png": PackedStringArray("res://Sprites/CreditsCicloCardiacoEn.png:en", "res://Sprites/CreditsCicloCardiacoPt.png:pt_BR", "res://Sprites/CreditsCicloCardiacoEs.png:es"),
+"res://Sprites/Sinapse/Imagens em Português/imagem10.jpg": PackedStringArray("res://Sprites/Sinapse/Imagens em Português/imagem10.jpg:pt_BR", "res://Sprites/Sinapse/Imagens em Inglês/thumbnail_image10.jpg:en"),
+"res://Sprites/Sinapse/Imagens em Português/imagem12.jpg": PackedStringArray("res://Sprites/Sinapse/Imagens em Português/imagem12.jpg:pt_BR", "res://Sprites/Sinapse/Imagens em Inglês/image12.jpg:en"),
+"res://Sprites/Sinapse/Imagens em Português/imagem13.jpg": PackedStringArray("res://Sprites/Sinapse/Imagens em Inglês/image13.jpg:en", "res://Sprites/Sinapse/Imagens em Português/imagem13.jpg:pt_BR"),
+"res://Sprites/Sinapse/Imagens em Português/imagem14.jpg": PackedStringArray("res://Sprites/Sinapse/Imagens em Português/imagem14.jpg:pt_BR", "res://Sprites/Sinapse/Imagens em Inglês/image14.jpg:en"),
+"res://Sprites/Sinapse/Imagens em Português/thumbnail_imagem3.jpg": PackedStringArray("res://Sprites/Sinapse/Imagens em Inglês/thumbnail_image3.jpg:en", "res://Sprites/Sinapse/Imagens em Português/thumbnail_imagem3.jpg:pt_BR"),
+"res://Sprites/Sinapse/Imagens em Português/thumbnail_imagem4.jpg": PackedStringArray("res://Sprites/Sinapse/Imagens em Português/thumbnail_imagem4.jpg:pt_BR", "res://Sprites/Sinapse/Imagens em Inglês/thumbnail_image4.jpg:en"),
+"res://Sprites/Sinapse/Imagens em Português/thumbnail_imagem5.jpg": PackedStringArray("res://Sprites/Sinapse/Imagens em Inglês/thumbnail_image5.jpg:en", "res://Sprites/Sinapse/Imagens em Português/thumbnail_imagem5.jpg:pt_BR"),
+"res://Sprites/Sinapse/Imagens em Português/thumbnail_imagem6.jpg": PackedStringArray("res://Sprites/Sinapse/Imagens em Português/thumbnail_imagem6.jpg:pt_BR", "res://Sprites/Sinapse/Imagens em Inglês/thumbnail_image6.jpg:en"),
+"res://Sprites/Sinapse/Imagens em Português/thumbnail_imagem7.jpg": PackedStringArray("res://Sprites/Sinapse/Imagens em Inglês/thumbnail_image7.jpg:en", "res://Sprites/Sinapse/Imagens em Português/thumbnail_imagem7.jpg:pt_BR"),
+"res://Sprites/Sinapse/Imagens em Português/thumbnail_imagem8.jpg": PackedStringArray("res://Sprites/Sinapse/Imagens em Português/thumbnail_imagem8.jpg:pt_BR", "res://Sprites/Sinapse/Imagens em Inglês/thumbnail_image8.jpg:en"),
+"res://Sprites/Sinapse/Imagens em Português/thumbnail_imagem9.jpg": PackedStringArray("res://Sprites/Sinapse/Imagens em Inglês/thumbnail_image10.jpg:en", "res://Sprites/Sinapse/Imagens em Português/thumbnail_imagem9.jpg:pt_BR"),
+"res://Sprites/Sinapse/creditsPt.png": PackedStringArray("res://Sprites/Sinapse/creditsPt.png:pt_BR", "res://Sprites/Sinapse/creditsEn.png:en"),
+"res://Sprites/Sinapse/welcomePt.png": PackedStringArray("res://Sprites/Sinapse/welcomePt.png:pt_BR", "res://Sprites/Sinapse/welcomeEn.png:en"),
+"res://Sprites/Tonicidade/Intros-pt/experimento1 - 0.png": PackedStringArray("res://Sprites/Tonicidade/intro - en/experimento1-0.png:en", "res://Sprites/Tonicidade/Intros-pt/experimento1 - 0.png:pt_BR", "res://Sprites/Tonicidade/intro - es/experimento1 - 0.png:es"),
+"res://Sprites/Tonicidade/Intros-pt/experimento2 - 0.png": PackedStringArray("res://Sprites/Tonicidade/intro - en/experimento2-0.png:en", "res://Sprites/Tonicidade/Intros-pt/experimento2 - 0.png:pt_BR", "res://Sprites/Tonicidade/intro - es/experimento2 - 0.png:es"),
+"res://Sprites/Tonicidade/Intros-pt/experimento2 - 1.png": PackedStringArray("res://Sprites/Tonicidade/intro - en/experimento2-1.png:en", "res://Sprites/Tonicidade/Intros-pt/experimento2 - 1.png:pt_BR", "res://Sprites/Tonicidade/intro - es/experimento2 - 1.png:es"),
+"res://Sprites/Tonicidade/Intros-pt/experimento3 - 0.png": PackedStringArray("res://Sprites/Tonicidade/intro - en/experimento3-0.png:en", "res://Sprites/Tonicidade/Intros-pt/experimento3 - 0.png:pt_BR", "res://Sprites/Tonicidade/intro - es/experimento3 - 0.png:es"),
+"res://Sprites/Tonicidade/Intros-pt/experimento3 - 1.png": PackedStringArray("res://Sprites/Tonicidade/intro - en/experimento3-1.png:en", "res://Sprites/Tonicidade/Intros-pt/experimento3 - 1.png:pt_BR", "res://Sprites/Tonicidade/intro - es/experimento3 - 1.png:es"),
+"res://Sprites/Tonicidade/Intros-pt/intro - 0.png": PackedStringArray("res://Sprites/Tonicidade/intro - en/intro 0.png:en", "res://Sprites/Tonicidade/Intros-pt/intro - 0.png:pt_BR", "res://Sprites/Tonicidade/intro - es/intro - 0.png:es"),
+"res://Sprites/Tonicidade/Intros-pt/intro - 1.png": PackedStringArray("res://Sprites/Tonicidade/intro - en/intro 1.png:en", "res://Sprites/Tonicidade/Intros-pt/intro - 1.png:pt_BR", "res://Sprites/Tonicidade/intro - es/intro - 1.png:es"),
+"res://Sprites/Tonicidade/Intros-pt/intro - 2.png": PackedStringArray("res://Sprites/Tonicidade/intro - en/intro 2.png:en", "res://Sprites/Tonicidade/Intros-pt/intro - 2.png:pt_BR", "res://Sprites/Tonicidade/intro - es/intro - 2.png:es"),
+"res://Sprites/Tonicidade/creditos/PORTUGUES.png": PackedStringArray("res://Sprites/Tonicidade/creditos/INGLES.png:en", "res://Sprites/Tonicidade/creditos/PORTUGUES.png:pt_BR", "res://Sprites/Tonicidade/creditos/ESPANHOL.png:es_BR")
+}
+locale/translations=PackedStringArray("res://Localization/Traducao.en.translation", "res://Localization/Traducao.es.translation", "res://Localization/Traducao.pt_BR.translation")
+locale/fallback="pt_br"
+locale/locale_filter_mode=0
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

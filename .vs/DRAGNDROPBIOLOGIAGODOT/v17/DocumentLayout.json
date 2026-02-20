@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Work\\Projetos\\FastProBR\\dragndropbiologiagodot\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{914F1DCC-2C43-4B5E-9D19-518C041C97D7}|DragNDropBiologiaGodot.csproj|d:\\work\\projetos\\fastprobr\\dragndropbiologiagodot\\scripts\\confirmdragslots.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{914F1DCC-2C43-4B5E-9D19-518C041C97D7}|DragNDropBiologiaGodot.csproj|solutionrelative:scripts\\confirmdragslots.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{914F1DCC-2C43-4B5E-9D19-518C041C97D7}|DragNDropBiologiaGodot.csproj|d:\\work\\projetos\\fastprobr\\dragndropbiologiagodot\\scripts\\ui\\draggableui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{914F1DCC-2C43-4B5E-9D19-518C041C97D7}|DragNDropBiologiaGodot.csproj|solutionrelative:scripts\\ui\\draggableui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{914F1DCC-2C43-4B5E-9D19-518C041C97D7}|DragNDropBiologiaGodot.csproj|d:\\work\\projetos\\fastprobr\\dragndropbiologiagodot\\scripts\\ui\\droparea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{914F1DCC-2C43-4B5E-9D19-518C041C97D7}|DragNDropBiologiaGodot.csproj|solutionrelative:scripts\\ui\\droparea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{914F1DCC-2C43-4B5E-9D19-518C041C97D7}|DragNDropBiologiaGodot.csproj|d:\\work\\projetos\\fastprobr\\dragndropbiologiagodot\\scripts\\manualtranslate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{914F1DCC-2C43-4B5E-9D19-518C041C97D7}|DragNDropBiologiaGodot.csproj|solutionrelative:scripts\\manualtranslate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{914F1DCC-2C43-4B5E-9D19-518C041C97D7}|DragNDropBiologiaGodot.csproj|d:\\work\\projetos\\fastprobr\\dragndropbiologiagodot\\scripts\\cheatdragndrop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{914F1DCC-2C43-4B5E-9D19-518C041C97D7}|DragNDropBiologiaGodot.csproj|solutionrelative:scripts\\cheatdragndrop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{914F1DCC-2C43-4B5E-9D19-518C041C97D7}|DragNDropBiologiaGodot.csproj|d:\\work\\projetos\\fastprobr\\dragndropbiologiagodot\\scripts\\feedbackmodalmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{914F1DCC-2C43-4B5E-9D19-518C041C97D7}|DragNDropBiologiaGodot.csproj|solutionrelative:scripts\\feedbackmodalmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{914F1DCC-2C43-4B5E-9D19-518C041C97D7}|DragNDropBiologiaGodot.csproj|d:\\work\\projetos\\fastprobr\\dragndropbiologiagodot\\scripts\\setlanguage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{914F1DCC-2C43-4B5E-9D19-518C041C97D7}|DragNDropBiologiaGodot.csproj|solutionrelative:scripts\\setlanguage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{914F1DCC-2C43-4B5E-9D19-518C041C97D7}|DragNDropBiologiaGodot.csproj|d:\\work\\projetos\\fastprobr\\dragndropbiologiagodot\\scripts\\changescene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{914F1DCC-2C43-4B5E-9D19-518C041C97D7}|DragNDropBiologiaGodot.csproj|solutionrelative:scripts\\changescene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{914F1DCC-2C43-4B5E-9D19-518C041C97D7}|DragNDropBiologiaGodot.csproj|d:\\work\\projetos\\fastprobr\\dragndropbiologiagodot\\scripts\\randomizepositions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{914F1DCC-2C43-4B5E-9D19-518C041C97D7}|DragNDropBiologiaGodot.csproj|solutionrelative:scripts\\randomizepositions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 30,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SetLanguage.cs",
+              "DocumentMoniker": "D:\\Work\\Projetos\\FastProBR\\dragndropbiologiagodot\\Scripts\\SetLanguage.cs",
+              "RelativeDocumentMoniker": "Scripts\\SetLanguage.cs",
+              "ToolTip": "D:\\Work\\Projetos\\FastProBR\\dragndropbiologiagodot\\Scripts\\SetLanguage.cs",
+              "RelativeToolTip": "Scripts\\SetLanguage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T00:22:15.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DropArea.cs",
+              "DocumentMoniker": "D:\\Work\\Projetos\\FastProBR\\dragndropbiologiagodot\\Scripts\\UI\\DropArea.cs",
+              "RelativeDocumentMoniker": "Scripts\\UI\\DropArea.cs",
+              "ToolTip": "D:\\Work\\Projetos\\FastProBR\\dragndropbiologiagodot\\Scripts\\UI\\DropArea.cs",
+              "RelativeToolTip": "Scripts\\UI\\DropArea.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T13:35:04.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DraggableUI.cs",
+              "DocumentMoniker": "D:\\Work\\Projetos\\FastProBR\\dragndropbiologiagodot\\Scripts\\UI\\DraggableUI.cs",
+              "RelativeDocumentMoniker": "Scripts\\UI\\DraggableUI.cs",
+              "ToolTip": "D:\\Work\\Projetos\\FastProBR\\dragndropbiologiagodot\\Scripts\\UI\\DraggableUI.cs",
+              "RelativeToolTip": "Scripts\\UI\\DraggableUI.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAA1wBcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T13:31:58.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CheatDragNDrop.cs",
+              "DocumentMoniker": "D:\\Work\\Projetos\\FastProBR\\dragndropbiologiagodot\\Scripts\\CheatDragNDrop.cs",
+              "RelativeDocumentMoniker": "Scripts\\CheatDragNDrop.cs",
+              "ToolTip": "D:\\Work\\Projetos\\FastProBR\\dragndropbiologiagodot\\Scripts\\CheatDragNDrop.cs",
+              "RelativeToolTip": "Scripts\\CheatDragNDrop.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T11:58:23.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ManualTranslate.cs",
+              "DocumentMoniker": "D:\\Work\\Projetos\\FastProBR\\dragndropbiologiagodot\\Scripts\\ManualTranslate.cs",
+              "RelativeDocumentMoniker": "Scripts\\ManualTranslate.cs",
+              "ToolTip": "D:\\Work\\Projetos\\FastProBR\\dragndropbiologiagodot\\Scripts\\ManualTranslate.cs",
+              "RelativeToolTip": "Scripts\\ManualTranslate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T12:51:34.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConfirmDragSlots.cs",
+              "DocumentMoniker": "D:\\Work\\Projetos\\FastProBR\\dragndropbiologiagodot\\Scripts\\ConfirmDragSlots.cs",
+              "RelativeDocumentMoniker": "Scripts\\ConfirmDragSlots.cs",
+              "ToolTip": "D:\\Work\\Projetos\\FastProBR\\dragndropbiologiagodot\\Scripts\\ConfirmDragSlots.cs",
+              "RelativeToolTip": "Scripts\\ConfirmDragSlots.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T18:55:11.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ChangeScene.cs",
+              "DocumentMoniker": "D:\\Work\\Projetos\\FastProBR\\dragndropbiologiagodot\\Scripts\\ChangeScene.cs",
+              "RelativeDocumentMoniker": "Scripts\\ChangeScene.cs",
+              "ToolTip": "D:\\Work\\Projetos\\FastProBR\\dragndropbiologiagodot\\Scripts\\ChangeScene.cs",
+              "RelativeToolTip": "Scripts\\ChangeScene.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T07:02:07.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FeedbackModalManager.cs",
+              "DocumentMoniker": "D:\\Work\\Projetos\\FastProBR\\dragndropbiologiagodot\\Scripts\\FeedbackModalManager.cs",
+              "RelativeDocumentMoniker": "Scripts\\FeedbackModalManager.cs",
+              "ToolTip": "D:\\Work\\Projetos\\FastProBR\\dragndropbiologiagodot\\Scripts\\FeedbackModalManager.cs",
+              "RelativeToolTip": "Scripts\\FeedbackModalManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T00:36:14.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RandomizePositions.cs",
+              "DocumentMoniker": "D:\\Work\\Projetos\\FastProBR\\dragndropbiologiagodot\\Scripts\\RandomizePositions.cs",
+              "RelativeDocumentMoniker": "Scripts\\RandomizePositions.cs",
+              "ToolTip": "D:\\Work\\Projetos\\FastProBR\\dragndropbiologiagodot\\Scripts\\RandomizePositions.cs",
+              "RelativeToolTip": "Scripts\\RandomizePositions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T13:46:35.504Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

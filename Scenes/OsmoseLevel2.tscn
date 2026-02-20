@@ -1,0 +1,1514 @@
+[gd_scene load_steps=40 format=3 uid="uid://dmlxttvni88lk"]
+
+[ext_resource type="Texture2D" uid="uid://dsughm83xunv5" path="res://Sprites/ex2table.png" id="1_5jy1v"]
+[ext_resource type="Script" uid="uid://c8b0j4gc33kbj" path="res://Scripts/ConveartedScripts/ConfirmDragSlots.gd" id="1_bh1m0"]
+[ext_resource type="Script" uid="uid://dc5esfxyt2rpo" path="res://Scripts/ConveartedScripts/CheatDragNDrop.gd" id="1_x03ms"]
+[ext_resource type="Texture2D" uid="uid://b78kyfm05wa2i" path="res://Sprites/tubosExp2.png" id="2_5jy1v"]
+[ext_resource type="Script" uid="uid://r7qh2xcm5m7t" path="res://Scripts/ConveartedScripts/ChangeScene.gd" id="2_i5w0w"]
+[ext_resource type="Texture2D" uid="uid://b1p40jyfyh47k" path="res://Sprites/exp2typeholder.png" id="3_vd2fw"]
+[ext_resource type="Script" uid="uid://b7proc6hub4fc" path="res://Scripts/ScreenCycle.gd" id="4_k7atq"]
+[ext_resource type="Texture2D" uid="uid://be8wjbkh8p731" path="res://Sprites/Vector-1.png" id="5_6j7vs"]
+[ext_resource type="Texture2D" uid="uid://byqoproawa0sn" path="res://Sprites/ContentFichasFigurasNova.png" id="5_40yqk"]
+[ext_resource type="Script" uid="uid://de5v6bbr5nyq4" path="res://Scripts/ConveartedScripts/ManualTranslate.gd" id="5_hrljh"]
+[ext_resource type="Texture2D" uid="uid://y4x1fc8mfhk5" path="res://Sprites/Frame 62.png" id="6_i5w0w"]
+[ext_resource type="Texture2D" uid="uid://bwc5viwpd73tl" path="res://Sprites/Vector-2.png" id="6_vd2fw"]
+[ext_resource type="Texture2D" uid="uid://cm4ac3qm1utt7" path="res://Sprites/explanationtextholderlevel3.png" id="7_bh1m0"]
+[ext_resource type="Texture2D" uid="uid://cq003rj81m1ge" path="res://Sprites/Vector.png" id="7_f1mqq"]
+[ext_resource type="Texture2D" uid="uid://dud6qrxj0xk74" path="res://Sprites/ExperimentNumber.png" id="8_nyyia"]
+[ext_resource type="Texture2D" uid="uid://fv766w54ovgu" path="res://Sprites/backbutton.png" id="9_k7atq"]
+[ext_resource type="Texture2D" uid="uid://ck3p8fgfqc718" path="res://Sprites/Componntes.png" id="10_0d6mu"]
+[ext_resource type="Texture2D" uid="uid://khgb5w5f6mes" path="res://Sprites/EmptyFichaNome.png" id="10_meb12"]
+[ext_resource type="Texture2D" uid="uid://d3i7an1sr5ekj" path="res://Sprites/EmptyFichaImage.png" id="12_1vbv4"]
+[ext_resource type="Script" uid="uid://c1vdo7syirael" path="res://Scripts/ConveartedScripts/DropArea.gd" id="15_5861j"]
+[ext_resource type="Script" uid="uid://b331rn3ah6f0u" path="res://Scripts/ConveartedScripts/DraggableUI.gd" id="18_ah58f"]
+[ext_resource type="Texture2D" uid="uid://b8xcbkblt6bho" path="res://Sprites/1.png" id="20_24ifc"]
+[ext_resource type="Texture2D" uid="uid://ck5h7buk7vhak" path="res://Sprites/2.png" id="21_7pj2f"]
+[ext_resource type="Texture2D" uid="uid://iqwpdi1kiswl" path="res://Sprites/3.png" id="22_h8l7q"]
+[ext_resource type="Texture2D" uid="uid://rft8vb0tn0dy" path="res://Sprites/4.png" id="23_vtsrt"]
+[ext_resource type="Texture2D" uid="uid://c4ip81rvlcg15" path="res://Sprites/BlackBlank.png" id="24_4k0g7"]
+[ext_resource type="Texture2D" uid="uid://drptq44pjaq7f" path="res://Sprites/RedBlank.png" id="25_vbo86"]
+[ext_resource type="Script" uid="uid://dlyrbja2ffcjy" path="res://Scripts/ConveartedScripts/FeedbackModalManager.gd" id="26_bh1m0"]
+[ext_resource type="Texture2D" uid="uid://61a6nogphdge" path="res://Sprites/balckoutImage.png" id="27_nyyia"]
+[ext_resource type="Texture2D" uid="uid://t7eqr45dq4mn" path="res://Sprites/FeedbackScreenGood.png" id="28_k7atq"]
+[ext_resource type="Texture2D" uid="uid://ceacxuk7jt6rs" path="res://Sprites/feedbackButton.png" id="29_0d6mu"]
+[ext_resource type="Texture2D" uid="uid://d1st5d6ja4omr" path="res://Sprites/FeedbackScreenBad.png" id="30_se81v"]
+[ext_resource type="Texture2D" uid="uid://bf7qfyu3fccwr" path="res://Sprites/Tonicidade/Intros-pt/experimento2 - 0.png" id="32_0d6mu"]
+[ext_resource type="Texture2D" uid="uid://ojwyb235k85" path="res://Sprites/Tonicidade/Intros-pt/experimento2 - 1.png" id="34_se81v"]
+[ext_resource type="Script" uid="uid://bopy5nbps7nmt" path="res://Scenes/FullscreenController.gd" id="35_se81v"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fb5sy"]
+atlas = ExtResource("10_0d6mu")
+region = Rect2(701, 643, 356, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l2mds"]
+atlas = ExtResource("10_0d6mu")
+region = Rect2(1131, 643, 356, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_33sb6"]
+atlas = ExtResource("10_0d6mu")
+region = Rect2(701, 643, 356, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n0yvj"]
+atlas = ExtResource("10_0d6mu")
+region = Rect2(1131, 643, 356, 96)
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_bh1m0")
+
+[node name="Cheats" type="Node" parent="."]
+script = ExtResource("1_x03ms")
+
+[node name="LoadScene" type="Node" parent="."]
+script = ExtResource("2_i5w0w")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.580392, 0.847059, 0.968627, 1)
+
+[node name="TextureRect2" type="TextureRect" parent="Background"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.37500003
+anchor_top = 0.786
+anchor_right = 0.37500003
+anchor_bottom = 0.786
+offset_left = -699.00006
+offset_top = -207.88
+offset_right = 699.99994
+offset_bottom = 208.12
+texture = ExtResource("1_5jy1v")
+expand_mode = 1
+
+[node name="TextureRect6" type="TextureRect" parent="Background"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.467
+anchor_top = 0.268
+anchor_right = 0.467
+anchor_bottom = 0.268
+offset_left = -291.64
+offset_top = -266.44
+offset_right = 291.36
+offset_bottom = 266.56
+texture = ExtResource("2_5jy1v")
+
+[node name="TextureRect" type="TextureRect" parent="Background/TextureRect6"]
+layout_mode = 0
+offset_left = 45.0
+offset_top = 79.0
+offset_right = 180.0
+offset_bottom = 176.0
+texture = ExtResource("3_vd2fw")
+metadata/_edit_group_ = true
+
+[node name="Label" type="RichTextLabel" parent="Background/TextureRect6/TextureRect"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/default_color = Color(0.00784314, 0.0313726, 0.368627, 1)
+theme_override_font_sizes/normal_font_size = 25
+text = "UREA_KEY"
+autowrap_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("5_hrljh")
+TranslationKey = "UREA_KEY"
+suffix = " 0,15M"
+
+[node name="TextureRect2" type="TextureRect" parent="Background/TextureRect6"]
+layout_mode = 0
+offset_left = 217.0
+offset_top = 79.0
+offset_right = 352.0
+offset_bottom = 176.0
+texture = ExtResource("3_vd2fw")
+metadata/_edit_group_ = true
+
+[node name="Label" type="RichTextLabel" parent="Background/TextureRect6/TextureRect2"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/default_color = Color(0.00784314, 0.0313726, 0.368627, 1)
+theme_override_font_sizes/normal_font_size = 25
+text = "NaCl 0,15M"
+autowrap_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("5_hrljh")
+TranslationKey = "NaCl"
+suffix = " 0,15M"
+
+[node name="TextureRect3" type="TextureRect" parent="Background/TextureRect6"]
+layout_mode = 0
+offset_left = 392.0
+offset_top = 79.0
+offset_right = 527.0
+offset_bottom = 176.0
+texture = ExtResource("3_vd2fw")
+metadata/_edit_group_ = true
+
+[node name="Label" type="RichTextLabel" parent="Background/TextureRect6/TextureRect3"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/default_color = Color(0.00784314, 0.0313726, 0.368627, 1)
+theme_override_font_sizes/normal_font_size = 25
+text = "SUCROSE_KEY"
+autowrap_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("5_hrljh")
+TranslationKey = "SUCROSE_KEY"
+suffix = " 0,15M"
+
+[node name="TextureRect7" type="TextureRect" parent="Background/TextureRect6"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.46300003
+anchor_top = 0.56100005
+anchor_right = 0.46300003
+anchor_bottom = 0.56100005
+offset_left = -111.929016
+offset_top = 231.98697
+offset_right = 140.07098
+offset_bottom = 334.98697
+texture = ExtResource("5_6j7vs")
+expand_mode = 3
+stretch_mode = 3
+
+[node name="TextureRect8" type="TextureRect" parent="Background/TextureRect6"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.586
+anchor_top = 0.54
+anchor_right = 0.586
+anchor_bottom = 0.54
+offset_left = 52.362
+offset_top = 243.18
+offset_right = 304.362
+offset_bottom = 346.18
+texture = ExtResource("6_vd2fw")
+expand_mode = 3
+stretch_mode = 3
+
+[node name="TextureRect9" type="TextureRect" parent="Background/TextureRect6"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.344
+anchor_top = 0.56100005
+anchor_right = 0.344
+anchor_bottom = 0.56100005
+offset_left = -271.552
+offset_top = 231.98697
+offset_right = -19.552002
+offset_bottom = 334.98697
+texture = ExtResource("7_f1mqq")
+expand_mode = 3
+stretch_mode = 3
+
+[node name="RightTopArea" type="TextureRect" parent="Background"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.87200004
+anchor_top = 0.266
+anchor_right = 0.87200004
+anchor_bottom = 0.266
+offset_left = -227.24011
+offset_top = -248.28
+offset_right = 225.75989
+offset_bottom = 247.72
+texture = ExtResource("5_40yqk")
+expand_mode = 1
+
+[node name="Label" type="RichTextLabel" parent="Background/RightTopArea"]
+layout_mode = 0
+offset_left = 3.0
+offset_right = 452.0
+offset_bottom = 70.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+bbcode_enabled = true
+text = "BELOW_DRAG_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("5_hrljh")
+TranslationKey = "BELOW_DRAG_KEY"
+_translations = {
+"{number}": "1"
+}
+
+[node name="Label2" type="Label" parent="Background/RightTopArea"]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 413.0
+offset_right = 433.0
+offset_bottom = 476.0
+theme_override_colors/font_color = Color(0.172549, 0.0784314, 0.462745, 1)
+theme_override_constants/line_spacing = -3
+text = "NOTE_BLUE_ARROWS_KEY"
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="RightBotArea" type="TextureRect" parent="Background"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.87200004
+anchor_top = 0.66800004
+anchor_right = 0.87200004
+anchor_bottom = 0.66800004
+offset_left = -227.24011
+offset_top = -154.44006
+offset_right = 225.75989
+offset_bottom = 154.55994
+texture = ExtResource("6_i5w0w")
+expand_mode = 1
+
+[node name="Label" type="RichTextLabel" parent="Background/RightBotArea"]
+layout_mode = 0
+offset_left = 3.0
+offset_right = 452.0
+offset_bottom = 70.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+bbcode_enabled = true
+text = "BELOW_DRAG_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("5_hrljh")
+TranslationKey = "BELOW_DRAG_KEY"
+_translations = {
+"{number}": "1"
+}
+
+[node name="TopArea" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.22000001
+anchor_bottom = 0.40500003
+offset_right = 0.5999756
+offset_bottom = -0.4000244
+grow_horizontal = 2
+texture = ExtResource("7_bh1m0")
+expand_mode = 1
+
+[node name="LevelArea" type="TextureRect" parent="TopArea"]
+layout_mode = 0
+offset_top = 28.0
+offset_right = 237.0
+offset_bottom = 98.0
+texture = ExtResource("8_nyyia")
+expand_mode = 5
+metadata/_edit_group_ = true
+
+[node name="Label" type="RichTextLabel" parent="TopArea/LevelArea"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 27
+text = "EXPERIMENT_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("5_hrljh")
+TranslationKey = "EXPERIMENT_KEY"
+_translations = {
+"{number}": "2"
+}
+
+[node name="Label" type="Label" parent="TopArea"]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 117.0
+offset_right = 400.0
+offset_bottom = 384.0
+theme_override_colors/font_color = Color(0.00784314, 0.0313726, 0.368627, 1)
+theme_override_font_sizes/font_size = 30
+text = "EXPERIMENT_2_TITLE"
+autowrap_mode = 3
+
+[node name="BackButton" type="TextureButton" parent="."]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -470.0
+offset_top = -96.0
+offset_right = -221.0
+offset_bottom = -11.0
+grow_horizontal = 0
+grow_vertical = 0
+texture_normal = ExtResource("9_k7atq")
+ignore_texture_size = true
+stretch_mode = 5
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="BackButton"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 46.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.188235, 0.431373, 0.541176, 1)
+theme_override_font_sizes/font_size = 31
+text = "BACK_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="QuitButton" type="TextureButton" parent="."]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -207.0
+offset_top = -96.0
+offset_right = -25.0
+offset_bottom = -15.0
+grow_horizontal = 0
+grow_vertical = 0
+texture_normal = SubResource("AtlasTexture_fb5sy")
+ignore_texture_size = true
+stretch_mode = 1
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="QuitButton"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 51
+text = "QUIT_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ConfirmButton" type="TextureButton" parent="."]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -470.0
+offset_top = -196.0
+offset_right = -21.0
+offset_bottom = -102.0
+grow_horizontal = 0
+grow_vertical = 0
+texture_normal = SubResource("AtlasTexture_l2mds")
+ignore_texture_size = true
+stretch_mode = 1
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="ConfirmButton"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 51
+text = "VERIFY_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.38000003
+anchor_top = 0.804
+anchor_right = 0.38000003
+anchor_bottom = 0.804
+offset_left = -675.60004
+offset_top = -181.32
+offset_right = 675.39996
+offset_bottom = 180.68
+theme_override_constants/separation = 38
+
+[node name="PlacementSlot" type="Control" parent="VBoxContainer"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
+[node name="Label" type="RichTextLabel" parent="VBoxContainer/PlacementSlot"]
+layout_mode = 0
+offset_top = 4.0
+offset_right = 330.0
+offset_bottom = 70.0
+grow_vertical = 2
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/normal_font_size = 31
+text = "OSMOLARITY_KEY"
+vertical_alignment = 1
+script = ExtResource("5_hrljh")
+TranslationKey = "OSMOLARITY_KEY"
+suffix = ":"
+
+[node name="DropLetter3" type="Control" parent="VBoxContainer/PlacementSlot" groups=["DropArea"]]
+custom_minimum_size = Vector2(200, 50)
+anchors_preset = 0
+offset_left = 390.0
+offset_top = 15.0
+offset_right = 635.0
+offset_bottom = 65.0
+script = ExtResource("15_5861j")
+onDropReset = true
+allowAnyDrop = true
+dropKey = "1"
+metadata/_edit_group_ = true
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/PlacementSlot/DropLetter3"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("10_meb12")
+expand_mode = 1
+
+[node name="DropLetter4" type="Control" parent="VBoxContainer/PlacementSlot" groups=["DropArea"]]
+custom_minimum_size = Vector2(200, 50)
+anchors_preset = 0
+offset_left = 727.0
+offset_top = 15.0
+offset_right = 972.0
+offset_bottom = 65.0
+script = ExtResource("15_5861j")
+onDropReset = true
+allowAnyDrop = true
+dropKey = "2"
+metadata/_edit_group_ = true
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/PlacementSlot/DropLetter4"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("10_meb12")
+expand_mode = 1
+
+[node name="DropLetter5" type="Control" parent="VBoxContainer/PlacementSlot" groups=["DropArea"]]
+custom_minimum_size = Vector2(200, 50)
+anchors_preset = 0
+offset_left = 1064.0
+offset_top = 15.0
+offset_right = 1309.0
+offset_bottom = 65.0
+script = ExtResource("15_5861j")
+onDropReset = true
+allowAnyDrop = true
+dropKey = "1"
+metadata/_edit_group_ = true
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/PlacementSlot/DropLetter5"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("10_meb12")
+expand_mode = 1
+
+[node name="PlacementSlot2" type="Control" parent="VBoxContainer"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
+[node name="Label" type="RichTextLabel" parent="VBoxContainer/PlacementSlot2"]
+layout_mode = 0
+offset_top = 15.0
+offset_right = 287.0
+offset_bottom = 65.0
+grow_vertical = 2
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/normal_font_size = 31
+text = "TONICITY_KEY"
+vertical_alignment = 1
+script = ExtResource("5_hrljh")
+TranslationKey = "TONICITY_KEY"
+suffix = ":"
+
+[node name="DropLetter3" type="Control" parent="VBoxContainer/PlacementSlot2" groups=["DropArea"]]
+custom_minimum_size = Vector2(200, 50)
+anchors_preset = 0
+offset_left = 390.0
+offset_top = 15.0
+offset_right = 635.0
+offset_bottom = 65.0
+script = ExtResource("15_5861j")
+onDropReset = true
+allowAnyDrop = true
+dropKey = "3"
+metadata/_edit_group_ = true
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/PlacementSlot2/DropLetter3"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("10_meb12")
+expand_mode = 1
+
+[node name="DropLetter4" type="Control" parent="VBoxContainer/PlacementSlot2" groups=["DropArea"]]
+custom_minimum_size = Vector2(200, 50)
+anchors_preset = 0
+offset_left = 727.0
+offset_top = 15.0
+offset_right = 972.0
+offset_bottom = 65.0
+script = ExtResource("15_5861j")
+onDropReset = true
+allowAnyDrop = true
+dropKey = "4"
+metadata/_edit_group_ = true
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/PlacementSlot2/DropLetter4"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("10_meb12")
+expand_mode = 1
+
+[node name="DropLetter5" type="Control" parent="VBoxContainer/PlacementSlot2" groups=["DropArea"]]
+custom_minimum_size = Vector2(200, 50)
+anchors_preset = 0
+offset_left = 1064.0
+offset_top = 15.0
+offset_right = 1309.0
+offset_bottom = 65.0
+script = ExtResource("15_5861j")
+onDropReset = true
+allowAnyDrop = true
+dropKey = "3"
+metadata/_edit_group_ = true
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/PlacementSlot2/DropLetter5"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("10_meb12")
+expand_mode = 1
+
+[node name="PlacementSlot3" type="Control" parent="VBoxContainer"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
+[node name="Label" type="RichTextLabel" parent="VBoxContainer/PlacementSlot3"]
+layout_mode = 0
+offset_top = 15.0
+offset_right = 275.0
+offset_bottom = 65.0
+grow_vertical = 2
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/normal_font_size = 31
+text = "EFFECT_CELL_KEY"
+vertical_alignment = 1
+script = ExtResource("5_hrljh")
+TranslationKey = "EFFECT_CELL_KEY"
+suffix = ":"
+
+[node name="DropLetter3" type="Control" parent="VBoxContainer/PlacementSlot3" groups=["DropArea"]]
+custom_minimum_size = Vector2(200, 50)
+anchors_preset = 0
+offset_left = 390.0
+offset_top = 15.0
+offset_right = 635.0
+offset_bottom = 140.0
+script = ExtResource("15_5861j")
+onDropReset = true
+allowAnyDrop = true
+dropKey = "5"
+metadata/_edit_group_ = true
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/PlacementSlot3/DropLetter3"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("12_1vbv4")
+expand_mode = 1
+
+[node name="DropLetter4" type="Control" parent="VBoxContainer/PlacementSlot3" groups=["DropArea"]]
+custom_minimum_size = Vector2(200, 50)
+anchors_preset = 0
+offset_left = 727.0
+offset_top = 15.0
+offset_right = 972.0
+offset_bottom = 140.0
+script = ExtResource("15_5861j")
+onDropReset = true
+allowAnyDrop = true
+dropKey = "6"
+metadata/_edit_group_ = true
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/PlacementSlot3/DropLetter4"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("12_1vbv4")
+expand_mode = 1
+
+[node name="DropLetter5" type="Control" parent="VBoxContainer/PlacementSlot3" groups=["DropArea"]]
+custom_minimum_size = Vector2(200, 50)
+anchors_preset = 0
+offset_left = 1064.0
+offset_top = 15.0
+offset_right = 1309.0
+offset_bottom = 140.0
+script = ExtResource("15_5861j")
+onDropReset = true
+allowAnyDrop = true
+dropKey = "7"
+metadata/_edit_group_ = true
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/PlacementSlot3/DropLetter5"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("12_1vbv4")
+expand_mode = 1
+
+[node name="DraggablePlacement" type="Control" parent="."]
+layout_mode = 1
+anchor_left = 0.87200004
+anchor_top = 0.26500002
+anchor_right = 0.87200004
+anchor_bottom = 0.26500002
+offset_left = -194.24011
+offset_top = -138.20001
+offset_right = 193.75989
+offset_bottom = 138.79999
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Draggable7" type="Control" parent="DraggablePlacement"]
+anchors_preset = 0
+offset_right = 190.0
+offset_bottom = 127.0
+script = ExtResource("18_ah58f")
+resetPositionOnRelease = false
+dropKey = "5"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable7"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("20_24ifc")
+expand_mode = 1
+
+[node name="Draggable10" type="Control" parent="DraggablePlacement"]
+anchors_preset = 0
+offset_left = 199.0
+offset_top = 147.0
+offset_right = 389.0
+offset_bottom = 274.0
+script = ExtResource("18_ah58f")
+resetPositionOnRelease = false
+dropKey = "7"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable10"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("21_7pj2f")
+expand_mode = 1
+
+[node name="Draggable13" type="Control" parent="DraggablePlacement"]
+anchors_preset = 0
+offset_top = 147.0
+offset_right = 190.0
+offset_bottom = 274.0
+script = ExtResource("18_ah58f")
+resetPositionOnRelease = false
+dropKey = "6"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable13"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("22_h8l7q")
+expand_mode = 1
+
+[node name="Draggable16" type="Control" parent="DraggablePlacement"]
+anchors_preset = 0
+offset_left = 199.0
+offset_top = 2.0
+offset_right = 389.0
+offset_bottom = 129.0
+script = ExtResource("18_ah58f")
+resetPositionOnRelease = false
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement/Draggable16"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("23_vtsrt")
+expand_mode = 1
+
+[node name="DraggablePlacement2" type="Control" parent="."]
+layout_mode = 1
+anchor_left = 0.87200004
+anchor_top = 0.70400006
+anchor_right = 0.87200004
+anchor_bottom = 0.70400006
+offset_left = -193.24011
+offset_top = -99.32007
+offset_right = 194.75989
+offset_bottom = 92.67993
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Draggable19" type="Control" parent="DraggablePlacement2"]
+anchors_preset = 0
+offset_left = 3.0
+offset_top = 3.0
+offset_right = 186.0
+offset_bottom = 57.0
+script = ExtResource("18_ah58f")
+resetPositionOnRelease = false
+dropKey = "3"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement2/Draggable19"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("24_4k0g7")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement2/Draggable19"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "HYPOTONIC_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Draggable20" type="Control" parent="DraggablePlacement2"]
+anchors_preset = 0
+offset_left = 3.0
+offset_top = 3.0
+offset_right = 186.0
+offset_bottom = 57.0
+script = ExtResource("18_ah58f")
+resetPositionOnRelease = false
+dropKey = "3"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement2/Draggable20"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("24_4k0g7")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement2/Draggable20"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "HYPOTONIC_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Draggable23" type="Control" parent="DraggablePlacement2"]
+anchors_preset = 0
+offset_left = 1.0
+offset_top = 69.0
+offset_right = 184.0
+offset_bottom = 123.0
+script = ExtResource("18_ah58f")
+resetPositionOnRelease = false
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement2/Draggable23"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("24_4k0g7")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement2/Draggable23"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "HYPERTONIC_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Draggable24" type="Control" parent="DraggablePlacement2"]
+anchors_preset = 0
+offset_left = 1.0
+offset_top = 69.0
+offset_right = 184.0
+offset_bottom = 123.0
+script = ExtResource("18_ah58f")
+resetPositionOnRelease = false
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement2/Draggable24"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("24_4k0g7")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement2/Draggable24"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "HYPERTONIC_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Draggable27" type="Control" parent="DraggablePlacement2"]
+anchors_preset = 0
+offset_top = 138.0
+offset_right = 183.0
+offset_bottom = 192.0
+script = ExtResource("18_ah58f")
+resetPositionOnRelease = false
+dropKey = "4"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement2/Draggable27"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("24_4k0g7")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement2/Draggable27"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "ISOTONIC_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Draggable28" type="Control" parent="DraggablePlacement2"]
+anchors_preset = 0
+offset_left = 1.0
+offset_top = 139.0
+offset_right = 184.0
+offset_bottom = 193.0
+script = ExtResource("18_ah58f")
+resetPositionOnRelease = false
+dropKey = "4"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement2/Draggable28"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("24_4k0g7")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement2/Draggable28"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "ISOTONIC_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Draggable31" type="Control" parent="DraggablePlacement2"]
+anchors_preset = 0
+offset_left = 202.0
+offset_top = -1.0
+offset_right = 385.0
+offset_bottom = 53.0
+script = ExtResource("18_ah58f")
+resetPositionOnRelease = false
+dropKey = "1"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement2/Draggable31"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("25_vbo86")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement2/Draggable31"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+text = "HYPOSMATIC_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Draggable32" type="Control" parent="DraggablePlacement2"]
+anchors_preset = 0
+offset_left = 202.0
+offset_top = -1.0
+offset_right = 385.0
+offset_bottom = 53.0
+script = ExtResource("18_ah58f")
+resetPositionOnRelease = false
+dropKey = "1"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement2/Draggable32"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("25_vbo86")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement2/Draggable32"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+text = "HYPOSMATIC_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Draggable35" type="Control" parent="DraggablePlacement2"]
+anchors_preset = 0
+offset_left = 204.0
+offset_top = 69.0
+offset_right = 387.0
+offset_bottom = 123.0
+script = ExtResource("18_ah58f")
+resetPositionOnRelease = false
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement2/Draggable35"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("25_vbo86")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement2/Draggable35"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+text = "HYPEROSMOTIC_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Draggable36" type="Control" parent="DraggablePlacement2"]
+anchors_preset = 0
+offset_left = 204.0
+offset_top = 69.0
+offset_right = 387.0
+offset_bottom = 123.0
+script = ExtResource("18_ah58f")
+resetPositionOnRelease = false
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement2/Draggable36"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("25_vbo86")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement2/Draggable36"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+text = "HYPEROSMOTIC_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Draggable39" type="Control" parent="DraggablePlacement2"]
+anchors_preset = 0
+offset_left = 204.0
+offset_top = 135.0
+offset_right = 387.0
+offset_bottom = 189.0
+script = ExtResource("18_ah58f")
+resetPositionOnRelease = false
+dropKey = "2"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement2/Draggable39"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("25_vbo86")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement2/Draggable39"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+text = "ISOSMOTIC_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Draggable40" type="Control" parent="DraggablePlacement2"]
+anchors_preset = 0
+offset_left = 204.0
+offset_top = 135.0
+offset_right = 387.0
+offset_bottom = 189.0
+script = ExtResource("18_ah58f")
+resetPositionOnRelease = false
+dropKey = "2"
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="TextureRect" parent="DraggablePlacement2/Draggable40"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("25_vbo86")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="DraggablePlacement2/Draggable40"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+text = "ISOSMOTIC_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FeedbackScreens" type="Control" parent="." node_paths=PackedStringArray("good", "bad")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("26_bh1m0")
+good = NodePath("FeedBackScreenGood")
+bad = NodePath("FeedBackScreenBad")
+metadata/_edit_lock_ = true
+
+[node name="FeedBackScreenGood" type="TextureRect" parent="FeedbackScreens"]
+visible = false
+self_modulate = Color(1, 1, 1, 0.588235)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("27_nyyia")
+
+[node name="Modal" type="TextureRect" parent="FeedbackScreens/FeedBackScreenGood"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -425.0
+offset_top = -235.0
+offset_right = 425.0
+offset_bottom = 235.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("28_k7atq")
+stretch_mode = 4
+
+[node name="Title" type="Label" parent="FeedbackScreens/FeedBackScreenGood/Modal"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -142.0
+offset_top = 59.0
+offset_right = 187.0
+offset_bottom = 155.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.180392, 0.545098, 0.411765, 1)
+theme_override_font_sizes/font_size = 65
+text = "WIN_KEY"
+
+[node name="Text" type="Label" parent="FeedbackScreens/FeedBackScreenGood/Modal"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -289.0
+offset_top = 143.0
+offset_right = 305.0
+offset_bottom = 338.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.192157, 0.435294, 0.545098, 1)
+theme_override_font_sizes/font_size = 35
+text = "WIN_TEXT_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton" type="TextureButton" parent="FeedbackScreens/FeedBackScreenGood/Modal"]
+layout_mode = 0
+offset_left = 287.0
+offset_top = 333.0
+offset_right = 564.0
+offset_bottom = 418.0
+texture_normal = ExtResource("29_0d6mu")
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="FeedbackScreens/FeedBackScreenGood/Modal/TextureButton"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -55.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.192157, 0.435294, 0.545098, 1)
+theme_override_font_sizes/font_size = 36
+text = "CONTINUE_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FeedBackScreenBad" type="TextureRect" parent="FeedbackScreens"]
+visible = false
+self_modulate = Color(1, 1, 1, 0.588235)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("27_nyyia")
+
+[node name="Modal" type="TextureRect" parent="FeedbackScreens/FeedBackScreenBad"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -425.0
+offset_top = -235.0
+offset_right = 425.0
+offset_bottom = 235.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("30_se81v")
+stretch_mode = 4
+
+[node name="Title" type="Label" parent="FeedbackScreens/FeedBackScreenBad/Modal"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -142.0
+offset_top = 59.0
+offset_right = 187.0
+offset_bottom = 155.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.701961, 0.223529, 0.223529, 1)
+theme_override_font_sizes/font_size = 65
+text = "LOSE_KEY"
+
+[node name="Text" type="Label" parent="FeedbackScreens/FeedBackScreenBad/Modal"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -289.0
+offset_top = 143.0
+offset_right = 305.0
+offset_bottom = 338.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.192157, 0.435294, 0.545098, 1)
+theme_override_font_sizes/font_size = 35
+text = "LOSE_TEXT_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton" type="TextureButton" parent="FeedbackScreens/FeedBackScreenBad/Modal"]
+layout_mode = 0
+offset_left = 287.0
+offset_top = 333.0
+offset_right = 564.0
+offset_bottom = 418.0
+texture_normal = ExtResource("29_0d6mu")
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="FeedbackScreens/FeedBackScreenBad/Modal/TextureButton"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -55.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.192157, 0.435294, 0.545098, 1)
+theme_override_font_sizes/font_size = 36
+text = "CONTINUE_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ScreenDisplay" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("32_0d6mu")
+
+[node name="ScreensManager" type="Node" parent="ScreenDisplay" node_paths=PackedStringArray("screenDisplay")]
+script = ExtResource("4_k7atq")
+screenDisplay = NodePath("..")
+images = Array[Texture2D]([ExtResource("32_0d6mu"), ExtResource("34_se81v")])
+
+[node name="Quit" type="TextureButton" parent="ScreenDisplay"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 56.0
+offset_top = -104.0
+offset_right = 478.0
+offset_bottom = -15.0
+grow_vertical = 0
+texture_normal = SubResource("AtlasTexture_33sb6")
+ignore_texture_size = true
+stretch_mode = 1
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="ScreenDisplay/Quit"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 51
+text = "QUIT_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Continue" type="TextureButton" parent="ScreenDisplay"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -478.0
+offset_top = -106.0
+offset_right = -56.0
+offset_bottom = -16.0
+grow_horizontal = 0
+grow_vertical = 0
+texture_normal = SubResource("AtlasTexture_n0yvj")
+ignore_texture_size = true
+stretch_mode = 1
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="ScreenDisplay/Continue"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 51
+text = "CONTINUE_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BackButton" type="TextureButton" parent="ScreenDisplay"]
+layout_mode = 1
+offset_top = 0.5
+offset_right = 257.0
+offset_bottom = 92.5
+texture_normal = ExtResource("9_k7atq")
+ignore_texture_size = true
+stretch_mode = 0
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="ScreenDisplay/BackButton"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 68.0
+offset_top = 3.0
+offset_bottom = -9.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.1882353, 0.43137255, 0.5411765, 1)
+theme_override_font_sizes/font_size = 36
+text = "BACK_KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 1
+
+[node name="FullscreenController" type="Node" parent="."]
+script = ExtResource("35_se81v")
+fullscreenEnabled = false
+
+[connection signal="on_fail_signal" from="." to="FeedbackScreens" method="trigger_modal" binds= [false]]
+[connection signal="on_pass_signal" from="." to="FeedbackScreens" method="trigger_modal" binds= [true]]
+[connection signal="pressed" from="ConfirmButton" to="." method="confirm_button"]
+[connection signal="pressed" from="FeedbackScreens/FeedBackScreenGood/Modal/TextureButton" to="LoadScene" method="load_scene" binds= ["res://Scenes/OsmoseLevel3.tscn"]]
+[connection signal="pressed" from="FeedbackScreens/FeedBackScreenBad/Modal/TextureButton" to="FeedbackScreens/FeedBackScreenBad" method="set_visible" binds= [false]]
+[connection signal="on_reach_final_screen" from="ScreenDisplay/ScreensManager" to="ScreenDisplay" method="set_visible" binds= [false]]
+[connection signal="pressed" from="ScreenDisplay/Continue" to="ScreenDisplay/ScreensManager" method="Next"]
+[connection signal="pressed" from="ScreenDisplay/BackButton" to="ScreenDisplay/ScreensManager" method="Previous"]
